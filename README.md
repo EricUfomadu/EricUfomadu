@@ -9,8 +9,8 @@ It rarely specifies what the system must disclose for that duty to be
 dischargeable. I build systems that close that gap and write about what the law
 should require.
 
-LL.B., University of Nigeria. B.S. Computer Science and B.A. Political Science,
-Stetson University, 2027. Co-founder of [Glawly](https://glawly.com), a legal
+LL.B., University of Nigeria. B.S. Computer Science with a minor in Political
+Science, Stetson University, 2027. Co-founder of [Glawly](https://glawly.com), a legal
 research platform indexing 8M+ U.S. judicial opinions.
 
 ---
